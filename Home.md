@@ -1,8 +1,8 @@
-# Klaw Architectural decision Records
+# Klaw Architectural Decision Records
 
 This wiki is intended to document the architectural decision made by Klaw contributors.
 
-[What are Architecural decision records?](https://adr.github.io/)
+[What are Architectural Decision Records?](https://adr.github.io/)
 
 # How it works
 
