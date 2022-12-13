@@ -2,6 +2,8 @@
 
 This wiki is intended to document the architectural decision made by Klaw contributors.
 
+[What are Architecural decision records?](https://adr.github.io/)
+
 # How it works
 
 - A Wiki page is created [following this template](https://github.com/joelparkerhenderson/architecture-decision-record/edit/main/templates/decision-record-template-by-michael-nygard/index.md), presenting a proposition.
