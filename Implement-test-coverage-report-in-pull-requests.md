@@ -1,10 +1,8 @@
-# Implement test coverage report in pull requests
-
-## Status
+# Status
 
 Proposed.
 
-## Context
+# Context
 
 We want to emphasize solid testing. One of the tool to maintain this is to have visibility of the test coverage for each pull request opened.
 
@@ -34,10 +32,10 @@ Running this coverage on every commit might be slow, even if limited to the scop
 ### Unknowns:
 - what are the thresholds we want to enforce?
 
-## Decision
+# Decision
 
-TBD
+TBD. [Discussion here](https://github.com/aiven/klaw/discussions/315).
 
-## Consequences
+# Consequences
 
 We gain visibility on our test coverage, a useful if flawed metric to monitor the health of the project. Additionally, not running the tests on every commit locally might be a net positive, as it could be a pain point as the codebase grows and tests take longer and longer to run.
